@@ -1,0 +1,45 @@
+output:
+Average Bike Usage by Season:
+1. Season : Spring dengan Average Bike Usage 2604
+2. Season : Summer dengan Average Bike Usage 4992
+3. Season : Fall dengan Average Bike Usage 5644
+4. Season : Winter dengan Average Bike Usage 4728
+
+Average Bike Usage by Weekday:
+1. Season : Sunday dengan Average Bike Usage 4992
+2. Season : Monday dengan Average Bike Usage 4338
+3. Season : Tuesday dengan Average Bike Usage 4511
+4. Season : Wednesday dengan Average Bike Usage 4549
+5. Season : Thursday dengan Average Bike Usage 4667
+6. Season : Friday dengan Average Bike Usage 4690
+7. Season : Saturday dengan Average Bike Usage 4551
+
+tolong bantu saya sesuaikan Insight dibawah ini dengan output code program dibawah! dan tolong gunakan gaya bahasa mahasiswa umur 21 tahun!
+
+
+output:
+Average Bike Usage by Weather Condition:
+1. Weather Condition : Clear dengan Average Bike Usage 4877
+2. Weather Condition : Misty dengan Average Bike Usage 4036
+3. Weather Condition : Light Snow/Rain dengan Average Bike Usage 1803
+4. Weather Condition : Heavy Rain/Snow dengan Average Bike Usage 0
+
+Average Bike Usage by Working Day:
+1. Working Day : Holiday dengan Average Bike Usage 4330
+2. Working Day : Working Day dengan Average Bike Usage 4585
+
+
+
+
+output:
+Average Bike Usage by Season and Weather Condition:
+1. Season : Spring dengan Average Bike Usage dari Clear 2811, Misty 2357, Light Snow/Rain 935, dan Heavy Rain/Snow 0
+2. Season : Summer dengan Average Bike Usage dari Clear 5549, Misty 4237, Light Snow/Rain 1169, dan Heavy Rain/Snow 0
+3. Season : Fall dengan Average Bike Usage dari Clear 5878, Misty 5222, Light Snow/Rain 2752, dan Heavy Rain/Snow 0
+4. Season : Winter dengan Average Bike Usage dari Clear 5044, Misty 4654, Light Snow/Rain 1962, dan Heavy Rain/Snow 0
+
+Average Bike Usage by Weekday:
+1. Season : Spring dengan Temp Range 0.06 - 0.57
+2. Season : Summer dengan Temp Range 0.25 - 0.81
+3. Season : Fall dengan Temp Range 0.47 - 0.86
+4. Season : Winter dengan Temp Range 0.22 - 0.66
